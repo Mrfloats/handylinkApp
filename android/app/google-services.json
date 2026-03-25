@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "962476435081",
+    "project_id": "backendhandylink",
+    "storage_bucket": "backendhandylink.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962476435081:android:1e927b3192e51fb30b0858",
+        "android_client_info": {
+          "package_name": "com.example.handylink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB2vSyIW7pS0uDhJd7e1bUd9Hm0iRdBIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962476435081:android:65b54883822beb6c0b0858",
+        "android_client_info": {
+          "package_name": "com.mrfloats.handylink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBB2vSyIW7pS0uDhJd7e1bUd9Hm0iRdBIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
